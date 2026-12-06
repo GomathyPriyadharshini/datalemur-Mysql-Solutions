@@ -12,7 +12,7 @@
 -- Pattern: Conditional Aggregation, GROUP BY
 -- Technique: Use SUM(CASE WHEN ...) to count clicks and impressions separately. Filter events for 2022, calculate CTR using 100.0 to avoid integer division, and round the result to 2 decimal places.
 -- Time complexity idea: O(n), where n is the number of rows scanned in the events table. Grouping by app_id adds aggregation overhead.
--- Solution
+-- Solution (Postgre sql)
 -- sql
 SELECT
     app_id,
